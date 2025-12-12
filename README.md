@@ -57,47 +57,6 @@ A beautiful, interactive educational Android app for children to learn Arabic an
 - **Navigation**: Navigation Component
 - **Design**: Material Design 3
 
-### Project Structure
-```
-app/
-├── data/                   # Database, DAOs, Entities, Repository
-├── viewmodels/             # ViewModels for state management
-├── utils/                  # Utility classes
-├── MainActivity.kt         # Main entry point
-├── AlphabetScreens.kt      # Arabic & French screens
-├── DrawLetterScreen.kt     # Drawing canvas
-├── GamesScreens.kt         # Memory & Quiz games
-└── ColoringScreen.kt       # Coloring activity
-```
-
----
-
-## 🚀 Getting Started
-
-### Prerequisites
-- Android Studio Hedgehog or newer
-- JDK 17
-- Android SDK 34
-- Minimum Android 7.0 (API 24)
-
-### Installation
-
-1. **Clone or open the project**
-   ```bash
-   cd C:\Users\hassa\AndroidStudioProjects\Kidslearning
-   ```
-
-2. **Open in Android Studio**
-   - File → Open → Select project folder
-   - Wait for Gradle sync
-
-3. **Run the app**
-   - Click Run button (▶️)
-   - Select device/emulator
-   - Wait for build and installation
-
----
-
 ## 📱 Screenshots
 
 ### Home Screen
@@ -173,25 +132,6 @@ User preferences
 - difficulty: String (easy/medium/hard)
 ```
 
----
-
-## 📊 Alphabet Data
-
-### Arabic Letters (28)
-```
-ا (Alif) - أسد 🦁
-ب (Ba) - بطة 🦆
-ت (Ta) - تفاحة 🍎
-... (and 25 more)
-```
-
-### French Letters (26)
-```
-A - Avion ✈️
-B - Ballon ⚽
-C - Chat 🐱
-... (and 23 more)
-```
 
 ---
 
@@ -217,96 +157,6 @@ C - Chat 🐱
 
 ---
 
-## 🔧 Configuration
-
-### Dependencies
-```kotlin
-// Core
-androidx.core:core-ktx:1.12.0
-androidx.lifecycle:lifecycle-runtime-ktx:2.6.2
-
-// Compose
-androidx.compose:compose-bom:2023.10.01
-androidx.compose.material3:material3
-
-// Navigation
-androidx.navigation:navigation-compose:2.7.5
-
-// Room
-androidx.room:room-runtime:2.6.1
-androidx.room:room-ktx:2.6.1
-
-// Coroutines
-kotlinx-coroutines-android:1.7.3
-```
-
-### Gradle
-- Kotlin: 1.9.10
-- Gradle: 8.13
-- AGP: 8.2.0
-- Compile SDK: 34
-- Min SDK: 24
-- Target SDK: 34
-
----
-
-## 🧪 Testing
-
-### Manual Testing Checklist
-- [ ] Splash screen animation
-- [ ] Navigation between screens
-- [ ] Arabic alphabet display (28 letters)
-- [ ] French alphabet display (26 letters)
-- [ ] Drawing functionality
-- [ ] Memory game logic
-- [ ] Quiz game scoring
-- [ ] Coloring interaction
-- [ ] Database persistence
-- [ ] Back button navigation
-
----
-
-## 📝 Future Enhancements
-
-- [ ] Add actual sound files (MP3)
-- [ ] Text-to-Speech integration
-- [ ] More games (puzzles, matching)
-- [ ] Achievements system
-- [ ] Parent dashboard
-- [ ] Progress reports
-- [ ] Multi-language UI
-- [ ] Cloud sync
-- [ ] Social sharing
-- [ ] Rewards/badges
-
----
-
-## 🐛 Troubleshooting
-
-### Build Issues
-```bash
-# Clean and rebuild
-./gradlew clean
-./gradlew build
-
-# Invalidate caches
-File → Invalidate Caches → Invalidate and Restart
-```
-
-### Common Problems
-- **Gradle sync fails**: Check internet connection
-- **SDK not found**: Install Android SDK 34
-- **JDK issues**: Use JDK 17
-- **Emulator slow**: Use physical device
-
----
-
-## 📄 License
-
-This project is created for educational purposes.
-
----
-
 ## 👨‍💻 Development
 
 ### Built With
@@ -316,13 +166,6 @@ This project is created for educational purposes.
 - Room Database
 - Material Design 3
 
-### Requirements
-- Android Studio Hedgehog+
-- JDK 17
-- Android SDK 34
-- Gradle 8.13
-
----
 
 ## 🎉 Acknowledgments
 
@@ -330,16 +173,6 @@ This project is created for educational purposes.
 - Jetpack Compose for modern UI
 - Room for database management
 - Kotlin Coroutines for async operations
-
----
-
-## 📞 Support
-
-For issues or questions:
-1. Check the documentation files
-2. Review the code comments
-3. Test on different devices
-4. Check Android Studio logs
 
 ---
 
@@ -357,7 +190,4 @@ For issues or questions:
 ---
 
 **Made with ❤️ for kids learning**
-
-**Version**: 1.0.0  
-**Last Updated**: December 2024  
-**Status**: ✅ Complete & Ready
+**Version**: 1.0.0 
